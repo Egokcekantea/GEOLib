@@ -266,9 +266,9 @@ from pathlib import Path
 # Save and inspect
 dm.serialize(Path("tutorial.stix"))
 
-fig, ax = dm.plot(0)
+fig, ax = dm.plot(0, 0)
 
-dm.execute()
+dm.execute(60)
 
 print("Result of scenario 0, calculation 0:")
 result = dm.get_result(0, 0)
