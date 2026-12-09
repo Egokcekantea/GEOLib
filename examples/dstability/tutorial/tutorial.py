@@ -266,7 +266,7 @@ from pathlib import Path
 # Save and inspect
 dm.serialize(Path("tutorial.stix"))
 
-fig, ax = dm.plot()
+fig, ax = dm.plot(0)
 
 dm.execute()
 
